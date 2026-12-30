@@ -17,7 +17,7 @@ class Aum < Formula
   def caveats
     <<~EOS
       aum ui (macOS) also needs the desk window (aum-desk), built from desk/ in the repo
-      and placed next to aum or on PATH. The phone app is served by .
+      and placed next to aum or on PATH. The phone app is served by `aum serve`.
     EOS
   end
 
