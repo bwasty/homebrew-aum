@@ -3,7 +3,7 @@ class Aum < Formula
   homepage "https://bwasty.github.io/aum/"
   url "https://github.com/bwasty/aum/archive/refs/tags/v1.5.0.tar.gz"
   sha256 "1a5e10587fb3455913b2bcb9d00decd20aa5932202fe5a696e59a9e0c3b97c9e"
-  license "0BSD"
+  license "FSL-1.1-MIT"
   head "https://github.com/bwasty/aum.git", branch: "main"
 
   depends_on "rust" => :build
@@ -16,8 +16,10 @@ class Aum < Formula
 
   def caveats
     <<~EOS
-      aum ui (macOS) also needs the desk window (aum-desk), built from desk/ in the repo
-      and placed next to aum or on PATH. The phone app is served by `aum serve`.
+      On macOS, aum ui needs AUM Desktop, built from desk/ in the repo.
+      Place aum-desktop next to aum or on PATH. With the older v1.5.0 CLI,
+      use the aum-desk binary. The renamed build also supports aum desktop.
+      The phone app is served by `aum serve`.
     EOS
   end
 
